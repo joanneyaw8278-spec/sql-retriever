@@ -1,0 +1,10 @@
+# Table list for testing SQL script extractor
+cfmast
+lnmast
+tcls_appdetails
+customer_customer_link
+txnhist
+cardmast
+nonexistent_table
+missing_data
+fake_table

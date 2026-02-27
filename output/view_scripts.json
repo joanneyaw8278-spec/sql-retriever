@@ -1,0 +1,8 @@
+{
+  "cfmast": "CREATE VIEW edm_prod.dp_eda_bwc_cfmast_d_rg AS\nSELECT customer_id, customer_name, segment_code, create_date\nFROM source_bwc.cfmast\nWHERE site_id = 'MY';",
+  "lnmast": "CREATE VIEW edm_prod.dp_eda_lns_lnmast_d AS\nSELECT loan_id, loan_type, principal_amount, interest_rate\nFROM source_lns.lnmast\nWHERE loan_status IN ('ACTIVE', 'PENDING');",
+  "tcls_appdetails": "CREATE VIEW edm_prod.dp_eda_clr_tcls_appdetails_d AS\nSELECT app_id, applicant_name, submission_date, approval_status\nFROM source_clr.tcls_appdetails\nWHERE region = 'APAC';",
+  "customer_customer_link": "CREATE VIEW edm_prod.dp_eda_kyc_customer_customer_link_m_my AS\nSELECT link_id, primary_customer_id, secondary_customer_id, relationship_type\nFROM source_kyc.customer_customer_link\nWHERE country_code = 'MY';",
+  "txnhist": "CREATE VIEW edm_prod.dp_eda_pfs_txnhist_d_my AS\nSELECT txn_id, account_id, txn_date, txn_amount, txn_type\nFROM source_pfs.txnhist\nWHERE site_id = 'MY';",
+  "cardmast": "CREATE VIEW edm_prod.dp_eda_cards_cardmast_m AS\nSELECT card_id, card_number, card_type, expiry_date, credit_limit\nFROM source_cards.cardmast\nWHERE card_status = 'ACTIVE';"
+}

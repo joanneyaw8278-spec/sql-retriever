@@ -1,0 +1,6 @@
+# Tables to retrieve from view_scripts.json
+cfmast
+lnmast
+tcls_appdetails
+customer_customer_link
+test_tbl
